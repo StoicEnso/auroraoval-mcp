@@ -1,0 +1,49 @@
+# AuroraOval MCP server
+
+Check real-time Northern Lights (Aurora Borealis) and Southern Lights (Aurora Australis) visibility from any AI assistant or agent.
+
+AuroraOval combines live 1-minute L1 spacecraft solar wind (`NOAA SOLAR1` / `DSCOVR` / `ACE` — `Bz`, `Bt`, proton speed, density, L1 transit ETA), OVATION Prime auroral reach, post-nautical `< -12°` astronomical darkness, moon illumination, and local hourly cloud-cover layers (Open-Meteo + MET Norway Locationforecast 2.0) into one clear `0-100` Tonight Viewing Score.
+
+- **Endpoint (Streamable HTTP):** `https://auroraoval.com/mcp`
+- **Auth:** none. Free read-only access (60 req/min/IP).
+- **Registry ID:** `com.auroraoval/aurora-radar`
+- **Docs:** https://auroraoval.com/docs · **API (OpenAPI 3.1):** https://auroraoval.com/openapi.json · **Agent Skill:** https://auroraoval.com/skill.md
+
+## Connect
+
+Claude (Settings -> Connectors -> Add custom connector), ChatGPT, Cursor, VS Code, and any MCP client supporting Streamable HTTP (`2025-03-26`): add a remote server with the URL `https://auroraoval.com/mcp`.
+
+```json
+{
+  "mcpServers": {
+    "auroraoval": {
+      "type": "http",
+      "url": "https://auroraoval.com/mcp"
+    }
+  }
+}
+```
+
+## Tools (4, all read-only)
+
+| Tool | What it does |
+| :--- | :--- |
+| `check_aurora_tonight` | Tonight Viewing Score (`0-100`), verdict (`GO NOW` / `WATCH HORIZON` / `CLOUDY` / `LOW ACTIVITY`), hourly low/mid/high cloud cover, `< -12°` darkness window, moon phase, OVATION reach, and live L1 solar wind for any city, US ZIP, park, or coordinates |
+| `get_live_solar_wind_bz` | Active L1 spacecraft (`SOLAR1`/`DSCOVR`/`ACE`), `bt_nt`, `bz_gsm_nt`, proton speed & density, electric field `Ey`, dynamic pressure, L1 transit ETA, current Kp, NOAA `G/R/S` scales, GOES X-ray flare class, and hemispheric power (GW) |
+| `get_top_clear_aurora_hubs` | Live ranked viewing corridors (`all`, `us`, `ca`, `uk`, `world`) sorted by Tonight Viewing Score and clear-sky probability |
+| `get_3day_kp_forecast` | Official NOAA 3-day 3-hour synoptic Kp forecast slots plus 27-day Bartels solar-rotation storm highlights |
+
+## Example prompts
+
+- "Can I see the Northern Lights tonight in Tromso? Check both solar wind Bz and cloud cover."
+- "What is the live IMF Bz, solar wind speed, and L1 arrival ETA right now?"
+- "Which aurora viewing corridors in North America have clear skies and high visibility tonight?"
+- "Give me the NOAA 3-day Kp forecast and any upcoming G1-G5 storm windows."
+
+## Agent Skill
+
+This repository also includes `SKILL.md` for Agent Skills compatible clients and `skills.sh`.
+
+---
+
+This repository holds the MCP registry listing (`server.json`), client manifest (`mcp.json`), Agent Skill (`SKILL.md`), and documentation. AuroraOval is operated by **Luli Labs Limited** (UK Company No. 16050221). Contact: hello@auroraoval.com.

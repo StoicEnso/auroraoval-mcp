@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "auroraoval": {
+      "url": "https://auroraoval.com/mcp",
+      "transport": "streamable-http",
+      "description": "Read-only real-time Northern & Southern Lights viewing score, 1-minute NOAA SOLAR1/DSCOVR solar wind & Bz, Open-Meteo + MET Norway cloud cover, and 3-day/27-day Kp forecasts."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.auroraoval/aurora-radar",
+  "title": "AuroraOval",
+  "description": "Live Northern & Southern Lights viewing scores, 1-min NOAA solar wind (Bz), clouds, and Kp.",
+  "version": "1.0.0",
+  "websiteUrl": "https://auroraoval.com/docs",
+  "repository": {
+    "url": "https://github.com/StoicEnso/auroraoval-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://auroraoval.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://auroraoval.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "authentication": "none",
+      "readOnly": true,
+      "toolCount": 4,
+      "dataSource": "NOAA SWPC SOLAR1/DSCOVR/ACE L1 Solar Wind, OVATION Prime, GOES X-Ray, Open-Meteo & MET Norway Cloud Cover",
+      "docs": "https://auroraoval.com/docs",
+      "serverCard": "https://auroraoval.com/.well-known/mcp.json",
+      "openapi": "https://auroraoval.com/openapi.json",
+      "skill": "https://auroraoval.com/skill.md"
+    }
+  }
+}
