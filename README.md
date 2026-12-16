@@ -1,5 +1,7 @@
 # AuroraOval MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-stoicenso-auroraoval-mcp-cd09733a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-stoicenso-auroraoval-mcp-cd09733a)
+
 Check real-time Northern Lights (Aurora Borealis) and Southern Lights (Aurora Australis) visibility from any AI assistant or agent.
 
 AuroraOval combines live 1-minute L1 spacecraft solar wind (`NOAA SOLAR1` / `DSCOVR` / `ACE` — `Bz`, `Bt`, proton speed, density, L1 transit ETA), OVATION Prime auroral reach, post-nautical `< -12°` astronomical darkness, moon illumination, and local hourly cloud-cover layers (Open-Meteo + MET Norway Locationforecast 2.0) into one clear `0-100` Tonight Viewing Score.
