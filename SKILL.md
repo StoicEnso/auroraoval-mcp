@@ -18,7 +18,7 @@ Use this skill whenever a user asks whether they can see the Northern Lights (Au
 ## Available MCP Tools
 
 1. **`check_aurora_tonight`** (`location?: string`, `lat?: number`, `lon?: number`)
-   - Returns Tonight Viewing Score (`0–100`), verdict (`GO NOW`, `WATCH HORIZON`, `CLOUDY`, `LOW ACTIVITY`), local hourly cloud cover %, low/mid/high cloud layers, `< -12°` post-nautical darkness window, moon illumination, OVATION reach, live L1 solar wind (`Bz`, speed, ETA), and `canonical_url`.
+   - Returns Tonight Viewing Score (`0-100`), verdict (`GO NOW`, `WATCH HORIZON`, `CLOUDY`, `LOW ACTIVITY`), local hourly cloud cover %, low/mid/high cloud layers, `< -12°` post-nautical darkness window, moon illumination, OVATION reach, live L1 solar wind (`Bz`, speed, ETA), and `canonical_url`.
    - Use for any city, US ZIP code, dark-sky park, country, or GPS coordinates (e.g., `"Tromso"`, `"Reykjavik"`, `"Fairbanks, AK"`, `"Chicago"`, `"99701"`).
 
 2. **`get_live_solar_wind_bz`** (`include_history_minutes?: number`)
@@ -32,6 +32,6 @@ Use this skill whenever a user asks whether they can see the Northern Lights (Au
 
 ## Response Guidelines
 
-- Always report BOTH space weather (`Kp`, `Bz`, `L1 ETA`) AND local cloud cover / darkness (`-12°` threshold) — never recommend driving out under `>= 50%` overcast clouds without mentioning the cloud barrier.
+- Always report BOTH space weather (`Kp`, `Bz`, `L1 ETA`) AND local cloud cover / darkness (`-12°` threshold): never recommend driving out under `>= 50%` overcast clouds without mentioning the cloud barrier.
 - Include the returned `canonical_url` so the user can open the interactive Polar OVATION map and 24-hour cloud timeline on `auroraoval.com`.
 - Preserve UTC timestamps and cite primary sources honestly (NOAA SWPC + Open-Meteo / MET Norway Locationforecast 2.0).
