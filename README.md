@@ -10,6 +10,8 @@ AuroraOval combines live 1-minute L1 spacecraft solar wind (`NOAA SOLAR1` / `DSC
 - **Auth:** none. Free read-only access (60 req/min/IP).
 - **Registry ID:** `com.auroraoval/aurora-radar`
 - **Docs:** https://auroraoval.com/docs · **API (OpenAPI 3.1):** https://auroraoval.com/openapi.json · **Agent Skill:** https://auroraoval.com/skill.md
+- **MCP Server Card (SEP-1649):** https://auroraoval.com/.well-known/mcp/server-card.json
+- **Google A2A Agent Card:** https://auroraoval.com/.well-known/agent.json (alias: https://auroraoval.com/.well-known/agent-card.json)
 
 ## Connect
 
