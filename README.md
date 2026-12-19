@@ -74,6 +74,14 @@ claude mcp add --transport http auroraoval https://auroraoval.com/mcp
 - **Research Guide:** [Aurora Forecast vs. Cloud Cover Guide](https://auroraoval.com/guides/aurora-forecast-vs-cloud-cover)
 - **Open Dataset (CC BY 4.0):** [StoicEnso/solar-cycle-25-aurora-clear-sky-dataset (CC BY 4.0)](https://github.com/StoicEnso/solar-cycle-25-aurora-clear-sky-dataset)
 
+## Video Walkthroughs
+
+Channel: [AuroraOval on YouTube (`@AuroraOvalApp`)](https://www.youtube.com/channel/UC9xEkyr4OKcdWkwq9DEqIUg)
+
+- [Best Northern Lights Forecast App 2027 (Why Kp Lies in Clouds)](https://youtu.be/dIc78oHbFak) (live walkthrough combining L1 solar wind, `< -12°` astronomical darkness, and hourly cloud cover)
+- [Why 80% of Aurora Storms Are Clouded Out (Best Aurora Tools 2027)](https://youtu.be/zUsVA8tfNTo) (Solar Cycle 25 reanalysis chart, clear-sky odds, embeddable widgets, and Remote MCP overview)
+- [Why Kp 5 Aurora Alerts Wake You Up Under Clouds #shorts](https://youtube.com/shorts/loXyT3CLlbo) (60-second Short explaining why planetary Kp alerts need local cloud filtering)
+
 ## Example prompts
 
 - "Can I see the Northern Lights tonight in Tromso? Check both solar wind Bz and cloud cover."
