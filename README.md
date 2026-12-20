@@ -74,6 +74,10 @@ claude mcp add --transport http auroraoval https://auroraoval.com/mcp
 
 - **Glama Connector:** [https://glama.ai/mcp/connectors/com.auroraoval/aurora-radar](https://glama.ai/mcp/connectors/com.auroraoval/aurora-radar) (inspect tool quality score and test live via MCP Inspector)
 - **Research Guide:** [Aurora Forecast vs. Cloud Cover Guide](https://auroraoval.com/guides/aurora-forecast-vs-cloud-cover)
+- **3-Way Hub Comparison:** [Tromso vs. Abisko vs. Rovaniemi Clear-Sky Aurora Comparison](https://auroraoval.com/compare/tromso-vs-abisko-vs-rovaniemi-aurora)
+- **Lodge & Hospitality Displays:** [Lodge Lobby TV Dashboard](https://auroraoval.com/lodge-lobby-tv-dashboard)
+- **Solar Cycle 25 Study:** [Solar Cycle 25 & 26 Clear-Sky Aurora Odds Study](https://auroraoval.com/studies/solar-cycle-25-26-clear-sky-aurora-odds)
+- **Clear-Sky Odds Research:** [Clear-Sky Aurora Odds Research Hub](https://auroraoval.com/research/clear-sky-aurora-odds)
 - **Open Dataset (CC BY 4.0):** [StoicEnso/solar-cycle-25-aurora-clear-sky-dataset (CC BY 4.0)](https://github.com/StoicEnso/solar-cycle-25-aurora-clear-sky-dataset)
 
 ## Video Walkthroughs
