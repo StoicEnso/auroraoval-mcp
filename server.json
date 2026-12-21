@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.auroraoval/aurora-radar",
   "title": "AuroraOval",
-  "description": "Live Northern & Southern Lights viewing scores, 1-min NOAA solar wind (Bz), clouds, and Kp.",
-  "version": "1.0.0",
+  "description": "Free zero-auth aurora forecast remote MCP server: 1-min NOAA solar wind (Bz), Kp & cloud cover.",
+  "version": "1.0.1",
   "websiteUrl": "https://auroraoval.com/docs",
   "repository": {
     "url": "https://github.com/StoicEnso/auroraoval-mcp",
@@ -26,7 +26,7 @@
   ],
   "_meta": {
     "io.modelcontextprotocol.registry/publisher-provided": {
-      "authentication": "none",
+      "authentication": "none (public read-only remote MCP)",
       "readOnly": true,
       "toolCount": 4,
       "dataSource": "NOAA SWPC SOLAR1/DSCOVR/ACE L1 Solar Wind, OVATION Prime, GOES X-Ray, Open-Meteo & MET Norway Cloud Cover",
