@@ -87,6 +87,8 @@ Channel: [AuroraOval on YouTube (`@AuroraOvalApp`)](https://www.youtube.com/chan
 - [Best Northern Lights Forecast App 2027 (Why Kp Lies in Clouds)](https://youtu.be/dIc78oHbFak) (live walkthrough combining L1 solar wind, `< -12°` astronomical darkness, and hourly cloud cover)
 - [Why 80% of Aurora Storms Are Clouded Out (Best Aurora Tools 2027)](https://youtu.be/zUsVA8tfNTo) (Solar Cycle 25 reanalysis chart, clear-sky odds, embeddable widgets, and Remote MCP overview)
 - [Why Kp 5 Aurora Alerts Wake You Up Under Clouds #shorts](https://youtube.com/shorts/loXyT3CLlbo) (60-second Short explaining why planetary Kp alerts need local cloud filtering)
+- [Tromso vs Abisko vs Rovaniemi: 92,502-Hour Clear-Sky Northern Lights Odds](https://www.youtube.com/watch?v=ft30EInQnmI) (92,502-hour clear-sky aurora odds comparison across Tromso, Abisko, and Rovaniemi)
+- [Cloud-Adjusted Aurora Forecast API & Live Embed Widget (NOAA Solar Wind + Hourly Clouds)](https://www.youtube.com/watch?v=o9vHmEpU60c) (walkthrough of the [live aurora embed widgets](https://auroraoval.com/widgets) and cloud-adjusted API from AuroraOval (auroraoval.com) by Luli Labs Limited)
 
 ## Example prompts
 
