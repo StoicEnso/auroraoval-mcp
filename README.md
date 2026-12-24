@@ -89,6 +89,7 @@ Channel: [AuroraOval on YouTube (`@AuroraOvalApp`)](https://www.youtube.com/chan
 - [Why Kp 5 Aurora Alerts Wake You Up Under Clouds #shorts](https://youtube.com/shorts/loXyT3CLlbo) (60-second Short explaining why planetary Kp alerts need local cloud filtering)
 - [Tromso vs Abisko vs Rovaniemi: 92,502-Hour Clear-Sky Northern Lights Odds](https://www.youtube.com/watch?v=ft30EInQnmI) (92,502-hour clear-sky aurora odds comparison across Tromso, Abisko, and Rovaniemi)
 - [Cloud-Adjusted Aurora Forecast API & Live Embed Widget (NOAA Solar Wind + Hourly Clouds)](https://www.youtube.com/watch?v=o9vHmEpU60c) (walkthrough of the [live aurora embed widgets](https://auroraoval.com/widgets) and cloud-adjusted API from AuroraOval (auroraoval.com) by Luli Labs Limited)
+- [Northern Lights Lodge Lobby TV Dashboard (Live 4K NOAA Solar Wind + Hourly Cloud Cover)](https://www.youtube.com/watch?v=XUAEXeS2KcA) (walkthrough of the [Northern Lights lodge lobby TV dashboard](https://auroraoval.com/lodge-lobby-tv-dashboard) displaying live 4K NOAA solar wind and hourly cloud cover)
 
 ## Example prompts
 
